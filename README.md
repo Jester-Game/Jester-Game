@@ -1,8 +1,6 @@
 # Hi, I'm Sid
 
-I'm a high school student who likes building things that have to work: robots, physics simulations, and
-models that read biomedical signals. I try to report every result with its conditions and its caveats,
-including the negative ones.
+I'm a high school student. I build robots, simulations, and models that read medical signals, and I write up what worked and what didn't.
 
 ## Projects
 
