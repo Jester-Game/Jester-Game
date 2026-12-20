@@ -1,11 +1,11 @@
 # Hi, I'm Sid
 
-I'm a high school student. I build robots, simulations, and models that read medical signals, and I write up what worked and what didn't.
+I'm a high school student working on AI and robotics. I build rovers, simulations, and machine learning models, some of them applied to biomedical data, and I write up what worked and what didn't.
 
 ## Projects
 
 - **[ANLS-Microbot-Sim](https://github.com/Jester-Game/ANLS-Microbot-Sim)**: a physics-based simulation of
-  20,000 magnetically actuated helical microbots navigating an artery to target tumor-feeding vessels.
+  20,000 magnetically actuated helical microbots steered by a reinforcement learning controller through an artery.
   GSDSEF 2026, 2nd place.
 - **[ecg-heartage](https://github.com/Jester-Game/ecg-heartage)**: a 133,730-parameter CNN that reads
   biological age and sex from one ECG lead, with the handheld hardware and an honest account of where it
@@ -18,5 +18,5 @@ I'm a high school student. I build robots, simulations, and models that read med
 
 ## In progress, still private
 
-An autonomous six-wheel rover and the intelligence stack that keeps it working as its sensors degrade, and
-deep learning for NMR metabolite quantification at two magnetic field strengths.
+A six-wheel autonomous rover and the AI that keeps it working as its sensors degrade, and deep learning for NMR
+spectroscopy at two magnetic field strengths.
