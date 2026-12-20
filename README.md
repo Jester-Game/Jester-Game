@@ -1,6 +1,6 @@
 # Hi, I'm Sid
 
-I'm a high school student working on AI and robotics. I build rovers, simulations, and machine learning models, some of them applied to biomedical data, and I write up what worked and what didn't.
+I'm a high school student working on AI and robotics. I build simulations and machine learning models, some of them applied to biomedical data, and I write up what worked and what didn't.
 
 ## Projects
 
@@ -18,5 +18,4 @@ I'm a high school student working on AI and robotics. I build rovers, simulation
 
 ## In progress, still private
 
-A six-wheel autonomous rover and the AI that keeps it working as its sensors degrade, and deep learning for NMR
-spectroscopy at two magnetic field strengths.
+Deep learning for NMR spectroscopy at two magnetic field strengths.
